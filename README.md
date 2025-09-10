@@ -1,0 +1,2 @@
+# Advancing-Medical-Text-Mining-with-Specialist-Classification-and-Named-Entity-Recognition-in-Bangla
+ArogyaNER is a research-driven project that introduces a Bangla Medical NLP framework for healthcare text analysis. While English dominates biomedical NLP resources, Bangla, spoken by over 230 million people, remains underrepresented. This project aims to bridge that gap by developing two essential tasks for Bangla medical text processing:
