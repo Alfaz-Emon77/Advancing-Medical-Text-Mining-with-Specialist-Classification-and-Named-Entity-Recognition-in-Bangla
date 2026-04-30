@@ -1,9 +1,9 @@
 # 🩺 BanglaBioCorpus: An NLP-driven
-**Framework for Medical Named Entity
+Framework for Medical Named Entity
 Recognition and Specialist Recommendation**
 
 ## 📌 Project Overview  
-**ArogyaNER** is a research-driven project that introduces a **Bangla Medical NLP framework** for healthcare text analysis. While English dominates biomedical NLP resources, Bangla, spoken by over 230 million people, remains underrepresented.  
+**BanglaBioCorpus** is a research-driven project that introduces a **Bangla Medical NLP framework** for healthcare text analysis. While English dominates biomedical NLP resources, Bangla, spoken by over 230 million people, remains underrepresented.  
 
 This project aims to bridge that gap by developing two essential tasks for Bangla medical text processing:  
 
@@ -49,7 +49,8 @@ ArogyaNER is just the beginning. Future improvements may include:
 ---
 
 ## 👨‍💻 Author  
-Developed by **Alfaz Emon (RS)**  
+Developed by **Alfaz Emon 
+
 *Intermediate CSE Researcher in NLP & Medical AI*  
 
 ---
